@@ -20,7 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - name: Install Rust
-        run: rustup toolchain install nightly-2026-08-15 --profile minimal
+        run: rustup toolchain install nightly-2026-09-25 --profile minimal
       # The hosted runner's virtual GPU does not support Metal 4.
       - name: Build tests with KosmicKrisp
-        run: cargo +nightly-2026-08-15 test --locked --features half --lib --example two_sum --no-run
+        run: cargo +nightly-2026-09-25 test --locked --features half --lib --example two_sum --no-run

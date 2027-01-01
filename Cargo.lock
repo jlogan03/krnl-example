@@ -485,7 +485,7 @@ dependencies = [
 [[package]]
 name = "krnl"
 version = "0.1.2-alpha"
-source = "git+https://github.com/jlogan03/krnl?branch=jlogan%2Fkosmickrisp#01ac2bbef20819fd8a3ba82b72e1de3266128cef"
+source = "git+https://github.com/jlogan03/krnl?branch=jlogan%2Fkosmickrisp#a64deaf2e8bbaac79d8d2015bb518ec300f55834"
 dependencies = [
  "anyhow",
  "ash",
@@ -512,7 +512,7 @@ dependencies = [
 [[package]]
 name = "krnl-core"
 version = "0.1.2-alpha"
-source = "git+https://github.com/jlogan03/krnl?branch=jlogan%2Fkosmickrisp#01ac2bbef20819fd8a3ba82b72e1de3266128cef"
+source = "git+https://github.com/jlogan03/krnl?branch=jlogan%2Fkosmickrisp#a64deaf2e8bbaac79d8d2015bb518ec300f55834"
 dependencies = [
  "bytemuck",
  "derive_more",
@@ -544,7 +544,7 @@ dependencies = [
 [[package]]
 name = "krnl-macros"
 version = "0.1.2-alpha"
-source = "git+https://github.com/jlogan03/krnl?branch=jlogan%2Fkosmickrisp#01ac2bbef20819fd8a3ba82b72e1de3266128cef"
+source = "git+https://github.com/jlogan03/krnl?branch=jlogan%2Fkosmickrisp#a64deaf2e8bbaac79d8d2015bb518ec300f55834"
 dependencies = [
  "bincode2",
  "bytemuck",
@@ -1107,7 +1107,7 @@ dependencies = [
 [[package]]
 name = "spirv-std"
 version = "0.11.0"
-source = "git+https://github.com/jlogan03/rust-gpu?branch=jlogan%2Ffloat-controls-intrinsics#18e7d247363b7e5a8642b476ecfdca797d899291"
+source = "git+https://github.com/jlogan03/rust-gpu?branch=jlogan%2Ffloat-controls-intrinsics#bee392d9a25f541d95ee2852275303c8272e8958"
 dependencies = [
  "bitflags",
  "glam",
@@ -1120,7 +1120,7 @@ dependencies = [
 [[package]]
 name = "spirv-std-macros"
 version = "0.11.0"
-source = "git+https://github.com/jlogan03/rust-gpu?branch=jlogan%2Ffloat-controls-intrinsics#18e7d247363b7e5a8642b476ecfdca797d899291"
+source = "git+https://github.com/jlogan03/rust-gpu?branch=jlogan%2Ffloat-controls-intrinsics#bee392d9a25f541d95ee2852275303c8272e8958"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -1131,7 +1131,7 @@ dependencies = [
 [[package]]
 name = "spirv-std-types"
 version = "0.11.0"
-source = "git+https://github.com/jlogan03/rust-gpu?branch=jlogan%2Ffloat-controls-intrinsics#18e7d247363b7e5a8642b476ecfdca797d899291"
+source = "git+https://github.com/jlogan03/rust-gpu?branch=jlogan%2Ffloat-controls-intrinsics#bee392d9a25f541d95ee2852275303c8272e8958"
 
 [[package]]
 name = "subtle"
