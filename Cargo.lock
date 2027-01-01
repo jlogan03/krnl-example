@@ -485,7 +485,7 @@ dependencies = [
 [[package]]
 name = "krnl"
 version = "0.1.2-alpha"
-source = "git+https://github.com/jlogan03/krnl?branch=jlogan%2Fkosmickrisp#a64deaf2e8bbaac79d8d2015bb518ec300f55834"
+source = "git+https://github.com/jlogan03/krnl?branch=jlogan%2Fkosmickrisp#a16abb4ae00bc48b652b2a43beffe654b9ad3e21"
 dependencies = [
  "anyhow",
  "ash",
@@ -501,6 +501,7 @@ dependencies = [
  "kosmickrisp-static",
  "krnl-core",
  "krnl-macros",
+ "log",
  "num-traits",
  "parking_lot",
  "paste",
@@ -512,7 +513,7 @@ dependencies = [
 [[package]]
 name = "krnl-core"
 version = "0.1.2-alpha"
-source = "git+https://github.com/jlogan03/krnl?branch=jlogan%2Fkosmickrisp#a64deaf2e8bbaac79d8d2015bb518ec300f55834"
+source = "git+https://github.com/jlogan03/krnl?branch=jlogan%2Fkosmickrisp#a16abb4ae00bc48b652b2a43beffe654b9ad3e21"
 dependencies = [
  "bytemuck",
  "derive_more",
@@ -544,7 +545,7 @@ dependencies = [
 [[package]]
 name = "krnl-macros"
 version = "0.1.2-alpha"
-source = "git+https://github.com/jlogan03/krnl?branch=jlogan%2Fkosmickrisp#a64deaf2e8bbaac79d8d2015bb518ec300f55834"
+source = "git+https://github.com/jlogan03/krnl?branch=jlogan%2Fkosmickrisp#a16abb4ae00bc48b652b2a43beffe654b9ad3e21"
 dependencies = [
  "bincode2",
  "bytemuck",

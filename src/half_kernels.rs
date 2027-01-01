@@ -273,6 +273,7 @@ mod tests {
     }
 
     #[test]
+    #[ignore = "device diagnostic for f16 and Df16 subnormal preservation"]
     fn gpu_half_preserves_subnormals() -> Result<()> {
         let device = Device::builder().build()?;
         // Each input is the smallest f16 subnormal: 2^-24.

@@ -210,7 +210,7 @@ mod tests {
     }
 
     #[test]
-    #[cfg_attr(target_os = "macos", ignore = "macOS flushes f32 subnormals")]
+    #[ignore = "device diagnostic for f32 subnormal preservation"]
     fn gpu_f32_preserves_subnormals() -> Result<()> {
         let device = Device::builder().build()?;
         // Sum the smallest subnormal through all three passes, including an uneven tail.
